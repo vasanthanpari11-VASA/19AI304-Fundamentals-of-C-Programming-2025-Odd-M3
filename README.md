@@ -286,7 +286,7 @@ int main()
     return 0;
 }
 # Output:
-<img width="1920" height="1080" alt="Screenshot (72)" src="https://github.com/user-attachments/assets/6f595ccf-9288-4dd3-9247-2911d26bd657" />
+<img width="1920" height="1080" alt="Screenshot (73)" src="https://github.com/user-attachments/assets/ce6e116b-6354-4360-ad46-93a864c458c6" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
